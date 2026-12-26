@@ -1,0 +1,323 @@
+# Inglês para entrevistas
+D: Apresentação, perguntas clássicas e os erros mais comuns de brasileiros.
+A: Inglês
+
+## Apresentação pessoal
+P: O entrevistador diz "Tell me about yourself". O que ele quer ouvir?
+* Um resumo curto da sua trajetória profissional
+- A história da sua família e da sua infância
+- Apenas o seu nome e a sua idade
+- A lista completa dos seus cursos desde a escola
+E: É um convite para resumir quem você é como profissional: o que faz hoje, o que já fez de relevante e por que está ali. Um a dois minutos bastam.
+P: Como dizer "Tenho 30 anos"?
+* I am 30 years old.
+- I have 30 years.
+- I have 30 years old.
+- I am with 30 years.
+E: Em inglês, idade usa o verbo "to be". "I have 30 years" é a tradução ao pé da letra e soa errado. Em muitos países a idade nem deve ser perguntada na entrevista.
+P: Como dizer "Sou formado em Administração"?
+* I have a degree in Business Administration.
+- I am formed in Business Administration.
+- I am graduated of Business Administration.
+- I did a formation in Business Administration.
+E: "To have a degree in" é a forma natural. "Formed" não significa formado na faculdade.
+P: Complete: "I ___ as a sales analyst for five years." (e ainda trabalho)
+* have been working
+- am working
+- work
+- was working
+E: Algo que começou no passado e continua hoje pede o present perfect continuous: "I have been working as a sales analyst for five years".
+P: Qual frase apresenta bem o seu cargo atual?
+* I'm currently a project manager at a software company.
+- I'm actually a project manager in a software company since 2020.
+- I'm currently project manager at a software company.
+- I currently am be a project manager at a software company.
+E: Profissão no singular leva artigo: "a project manager". E "actually" significa "na verdade", não "atualmente".
+
+## Experiência e resultados
+P: Como dizer "Fui responsável por uma equipe de oito pessoas"?
+* I was responsible for a team of eight people.
+- I was responsible of a team of eight people.
+- I was responsible by a team of eight people.
+- I had responsible for a team of eight people.
+E: O par certo é "responsible for". "Of" e "by" são traduções diretas do português.
+P: Complete: "I ___ sales by 20% last year."
+* increased
+- have increased
+- increase
+- was increased
+E: "Last year" indica um momento terminado, então o verbo vai para o passado simples: "increased".
+P: Qual verbo combina com "a project" para dizer que você o liderou?
+* led
+- leaded
+- lead
+- leading
+E: O passado de "lead" é "led", e a pronúncia é "léd". "Leaded" não é o passado desse verbo.
+P: O que significa "I met all my deadlines"?
+* Cumpri todos os meus prazos
+- Conheci todos os meus chefes
+- Perdi todos os meus prazos
+- Marquei todas as minhas reuniões
+E: "Deadline" é prazo, e "meet a deadline" é cumprir o prazo. O contrário é "miss a deadline".
+P: O entrevistador pede: "Give me an example of a problem you solved." Qual é a melhor estrutura de resposta?
+* Situação, tarefa, ação e resultado
+- Resultado, desculpa, opinião e elogio
+- Apenas o resultado, sem contexto
+- Uma lista das suas qualidades
+E: É o método STAR: Situation, Task, Action, Result. Conte o contexto, o que cabia a você, o que você fez e no que deu.
+
+## Perguntas clássicas
+P: O que o entrevistador pergunta com "What are your strengths?"
+* Quais são os seus pontos fortes
+- Quais são as suas forças físicas
+- Quais são os seus planos
+- Quais são as suas exigências
+E: "Strengths" são os pontos fortes. O par é "weaknesses", os pontos fracos.
+P: O que significa "Why should we hire you?"
+* Por que devemos contratar você?
+- Por que devemos demitir você?
+- Por que você deve nos contratar?
+- Por que devemos pagar mais a você?
+E: "To hire" é contratar. "To fire" é demitir. Uma letra muda tudo.
+P: Qual resposta funciona melhor para "Why do you want to work here?"
+* I admire your products, and this role matches my experience in customer support.
+- Because I need a job and the salary is good.
+- Because my friend works here and it is near my house.
+- I don't know, I applied to many companies.
+E: Mostre que você pesquisou a empresa e ligue a vaga à sua experiência.
+P: O que o entrevistador quer saber com "Where do you see yourself in five years?"
+* Quais são os seus planos de carreira
+- Em que cidade você quer morar
+- Quantos anos você terá
+- Quando você quer tirar férias
+E: A pergunta é sobre objetivos profissionais. Fale do que quer aprender e de como quer crescer.
+P: O que significa "What are your salary expectations?"
+* Qual é a sua pretensão salarial?
+- Qual é o seu salário atual?
+- Quando você espera receber?
+- Quais benefícios você tem hoje?
+E: "Expectations" aqui é a pretensão. Uma saída educada é dar uma faixa: "I'm looking for something between... and..., but I'm open to discussing it".
+
+## Qualidades e pontos a melhorar
+P: Como dizer "Aprendo rápido"?
+* I'm a quick learner.
+- I'm a fast learning.
+- I learn quick person.
+- I'm a rapid student.
+E: "Quick learner" ou "fast learner" é a expressão usada em currículos e entrevistas.
+P: O que significa "I'm a team player"?
+* Trabalho bem em equipe
+- Jogo em um time de futebol
+- Sou o chefe da equipe
+- Gosto de trabalhar sozinho
+E: É alguém que colabora e ajuda o grupo. Vale dar um exemplo, porque a frase sozinha é muito repetida.
+P: O que significa "detail-oriented"?
+* Atento aos detalhes
+- Perdido nos detalhes
+- Que não liga para detalhes
+- Orientado por outra pessoa
+E: "Oriented" depois de um substantivo indica foco: detail-oriented, results-oriented, customer-oriented.
+P: Qual resposta para "What is your greatest weakness?" passa mais maturidade?
+* I used to struggle with public speaking, so I took a course and now I present every month.
+- I have no weaknesses.
+- I'm always late, but people get used to it.
+- I hate working with other people.
+E: Cite uma dificuldade real, que não impeça o trabalho, e conte o que você fez para melhorar.
+P: Complete: "I'm good ___ solving problems."
+* at
+- in
+- on
+- of
+E: "Good at" é o par fixo para habilidades, seguido de verbo com -ing: "good at solving", "good at writing".
+
+## Vocabulário de trabalho
+P: O que é um "résumé" nos Estados Unidos?
+* O currículo
+- A demissão
+- A retomada de uma reunião
+- O resumo de uma reunião
+E: No inglês americano, "résumé" é o currículo. No britânico, usa-se "CV". O verbo "resume", sem acento, é retomar.
+P: O que significa "full-time job"?
+* Emprego em tempo integral
+- Emprego temporário
+- Emprego noturno
+- Emprego sem salário
+E: "Full-time" é período integral. "Part-time" é meio período ou carga reduzida.
+P: O que é "background" em "Tell me about your background"?
+* A sua formação e experiência
+- O fundo da sua tela
+- A sua família
+- O seu endereço
+E: Na entrevista, "background" é a bagagem profissional e acadêmica.
+P: O que são "soft skills"?
+* Habilidades de comportamento e convivência
+- Conhecimentos de programas de computador
+- Habilidades fáceis de aprender
+- Cursos de curta duração
+E: São comunicação, organização, trabalho em equipe. Os conhecimentos técnicos são "hard skills".
+P: O que significa "to be laid off"?
+* Ser dispensado por corte ou redução de equipe
+- Ser promovido
+- Pedir demissão
+- Tirar folga
+E: Indica corte da empresa, não falha sua. "To be fired" costuma indicar demissão por desempenho ou conduta. "To quit" é pedir demissão.
+
+## Falsos cognatos
+P: O que significa "actually"?
+* Na verdade
+- Atualmente
+- Ativamente
+- Raramente
+E: "Atualmente" é "currently" ou "nowadays".
+P: Como dizer "Pretendo fazer uma pós-graduação"?
+* I intend to do a postgraduate course.
+- I pretend to do a postgraduate course.
+- I attend to do a postgraduate course.
+- I pretend doing a postgraduate course.
+E: "To pretend" é fingir. "Pretender" é "to intend" ou "to plan".
+P: O que significa "to attend a meeting"?
+* Participar de uma reunião
+- Atender uma reunião por telefone
+- Cancelar uma reunião
+- Esperar por uma reunião
+E: "To attend" é comparecer. "Atender o cliente" é "to help" ou "to assist the customer"; atender o telefone é "to answer the phone".
+P: O que é "a college" nos Estados Unidos?
+* Uma faculdade
+- Um colégio de ensino médio
+- Um colega de trabalho
+- Uma escola de idiomas
+E: Ensino médio é "high school". Colega de trabalho é "colleague" ou "coworker".
+P: Como dizer "Assisti a um curso online de vendas"?
+* I took an online sales course.
+- I assisted an online sales course.
+- I made an online sales course.
+- I attended to an online sales course.
+E: Fazer um curso é "to take a course". "To assist" é ajudar, e "make a course" daria a ideia de criar o curso.
+
+## Gramática que mais derruba
+P: Qual frase está correta?
+* She works in the finance department.
+- She work in the finance department.
+- She is work in the finance department.
+- She working in the finance department.
+E: Na terceira pessoa do presente simples, o verbo ganha -s: he works, she works.
+P: Qual frase está correta?
+* I didn't know the answer.
+- I didn't knew the answer.
+- I not knew the answer.
+- I don't knew the answer.
+E: O "did" já marca o passado. O verbo principal volta à forma básica: "didn't know".
+P: Complete: "I'm interested ___ this position."
+* in
+- on
+- for
+- at
+E: "Interested in" é o par fixo.
+P: Complete: "I look forward to ___ from you."
+* hearing
+- hear
+- heard
+- be hearing
+E: Aqui "to" é preposição, e depois dela vem o verbo com -ing. É a frase clássica para terminar um e-mail.
+P: Qual frase está correta?
+* I have two years of experience in sales.
+- I have two years of experiences in sales.
+- I have two years experience of sales.
+- I have experience of two years on sales.
+E: "Experience" no sentido profissional é incontável, sem plural. E a área vem com "in": "experience in sales".
+
+## Quando você não entende
+P: Qual é a forma educada de pedir para repetir?
+* Could you repeat that, please?
+- Repeat!
+- What?
+- I don't listen you.
+E: "Could you...?" é educado e muito usado. Pedir para repetir é normal e melhor do que responder à pergunta errada.
+P: Como pedir para a pessoa falar mais devagar?
+* Could you speak a little more slowly, please?
+- Could you speak more lower, please?
+- Can you talk with less speed for me?
+- Speak slowly you, please.
+E: "Slowly" é devagar. Cuidado com "lower", que pede para falar mais baixo.
+P: O que significa "Just to make sure I understood..."?
+* Só para confirmar se eu entendi...
+- Só para ter certeza de que você entendeu...
+- Eu já tinha entendido...
+- Eu nunca vou entender...
+E: Use essa frase e repita a pergunta com as suas palavras. Mostra atenção e ainda dá tempo para pensar.
+P: Como ganhar alguns segundos para pensar?
+* That's a good question. Let me think for a moment.
+- Wait, I don't have idea.
+- Stop, please.
+- I pass.
+E: Uma pausa anunciada é bem vista. O silêncio sem aviso ou o "I pass" passam insegurança.
+P: Qual frase está correta para dizer "Não tenho certeza"?
+* I'm not sure.
+- I don't have sure.
+- I haven't sure.
+- I'm not have sure.
+E: Em inglês, você "está" certo: "to be sure". "I don't have sure" é tradução ao pé da letra.
+
+## Entrevista por vídeo
+P: O que perguntar para saber se estão ouvindo você?
+* Can you hear me?
+- Can you listen me?
+- Are you hearing to me?
+- Do you listen my voice?
+E: "Hear" é perceber o som. "Listen to" é prestar atenção. Para testar o áudio, use "hear".
+P: O que significa "You're on mute"?
+* O seu microfone está desligado
+- A sua câmera está desligada
+- A sua internet caiu
+- Você está falando alto demais
+E: "On mute" é sem som. A resposta natural é "Sorry, can you hear me now?".
+P: O que o entrevistador pede com "Could you share your screen?"
+* Que você compartilhe a sua tela
+- Que você limpe a sua tela
+- Que você desligue a tela
+- Que você dê o seu computador
+E: "To share" é compartilhar. Feche as abas pessoais antes.
+P: Como avisar que a conexão está ruim?
+* Sorry, my connection is unstable.
+- Sorry, my conection is broke.
+- Sorry, my internet is fallen.
+- Sorry, my net is weakly.
+E: "My connection is unstable" ou "You're breaking up", quando é o áudio do outro que está cortando.
+P: O que significa "Let's get started"?
+* Vamos começar
+- Vamos encerrar
+- Vamos remarcar
+- Vamos fazer uma pausa
+E: É a frase que abre a conversa. Para encerrar, você ouvirá "Let's wrap up".
+
+## Suas perguntas e a despedida
+P: O entrevistador diz "Do you have any questions for me?" O que é melhor fazer?
+* Fazer uma ou duas perguntas sobre a vaga ou a equipe
+- Dizer "No" e se levantar
+- Perguntar o salário do entrevistador
+- Pedir a resposta na hora
+E: Ter perguntas prontas mostra interesse. Leve duas ou três anotadas.
+P: O que significa "What does a typical day look like in this role?"
+* Como é um dia normal nesta função?
+- Qual é o horário de saída nesta função?
+- Que roupa se usa nesta função?
+- Que dia começa esta função?
+E: É uma ótima pergunta para você fazer, porque mostra interesse no trabalho em si.
+P: Como perguntar quais são as próximas etapas do processo?
+* What are the next steps in the process?
+- What are the next stairs of the process?
+- Which is the next process step for do?
+- When you will hire me?
+E: "Next steps" são as próximas etapas. Perguntar isso é normal e ajuda você a saber quando esperar resposta.
+P: Qual é uma boa frase para terminar a entrevista?
+* Thank you for your time. It was a pleasure talking to you.
+- Thanks for the interview, bye bye.
+- Thank you for loose your time with me.
+- It was a pleasure to know you, please hire me.
+E: Agradeça o tempo e feche com educação. "Perder" seria "lose", mas não sugira que a conversa foi perda de tempo.
+P: O que significa "We'll be in touch"?
+* Entraremos em contato
+- Vamos nos tocar
+- Você está contratado
+- A vaga foi preenchida
+E: É uma despedida padrão, que não garante nem nega a vaga. Se não vier resposta, vale enviar um e-mail depois de cerca de uma semana.
