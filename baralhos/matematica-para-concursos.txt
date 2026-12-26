@@ -1,0 +1,195 @@
+# Matemática para concursos
+D: Porcentagem, regra de três, frações, proporção, juros simples e equações, com a conta explicada em cada questão.
+A: Matemática
+
+## Porcentagem
+P: Quanto é 15% de 240?
+* 36
+- 24
+- 30
+- 40
+E: 15% é 15/100. Então 0,15 × 240 = 36.
+P: Um produto de R$ 80 teve desconto de 25%. Qual é o novo preço?
+* R$ 60
+- R$ 55
+- R$ 65
+- R$ 20
+E: 25% de 80 é 20. O preço cai para 80 − 20 = 60.
+P: Um salário de R$ 2.000 recebeu aumento de 8%. Qual é o novo valor?
+* R$ 2.160
+- R$ 2.080
+- R$ 2.800
+- R$ 2.016
+E: 8% de 2.000 é 160. O novo salário é 2.000 + 160 = 2.160.
+P: Em uma turma de 40 alunos, 14 são meninos. Qual é a porcentagem de meninos?
+* 35%
+- 14%
+- 28%
+- 40%
+E: 14 ÷ 40 = 0,35, que é 35%.
+P: Um preço subiu 10% e depois caiu 10%. O que aconteceu com ele?
+* Caiu 1%
+- Ficou igual
+- Subiu 1%
+- Caiu 10%
+E: 1,10 × 0,90 = 0,99. O preço final é 99% do inicial. A queda é calculada sobre um valor maior.
+
+## Regra de três
+P: Se 3 cadernos custam R$ 24, quanto custam 7 cadernos?
+* R$ 56
+- R$ 48
+- R$ 63
+- R$ 72
+E: Cada caderno custa 24 ÷ 3 = 8. Sete cadernos custam 7 × 8 = 56.
+P: Quatro pedreiros fazem um muro em 6 dias. No mesmo ritmo, em quantos dias 3 pedreiros fazem o mesmo muro?
+* 8 dias
+- 4 dias e meio
+- 7 dias
+- 9 dias
+E: Menos gente leva mais tempo: a relação é inversa. São 4 × 6 = 24 dias de trabalho, e 24 ÷ 3 = 8.
+P: Um carro percorre 180 km com 15 litros. Quantos litros usa em 300 km?
+* 25 litros
+- 20 litros
+- 24 litros
+- 30 litros
+E: O carro faz 180 ÷ 15 = 12 km por litro. Para 300 km, 300 ÷ 12 = 25.
+P: A 60 km/h, uma viagem dura 4 horas. Quanto tempo dura a 80 km/h?
+* 3 horas
+- 2 horas
+- 3 horas e meia
+- 5 horas
+E: A distância é 60 × 4 = 240 km. A 80 km/h, 240 ÷ 80 = 3.
+P: Uma torneira enche 40 litros em 8 minutos. Quantos litros enche em 1 hora?
+* 300 litros
+- 240 litros
+- 320 litros
+- 400 litros
+E: São 40 ÷ 8 = 5 litros por minuto. Em 60 minutos, 5 × 60 = 300.
+
+## Frações
+P: Quanto é 1/2 + 1/3?
+* 5/6
+- 2/5
+- 1/6
+- 2/6
+E: Com denominador 6: 3/6 + 2/6 = 5/6. Não se somam os denominadores.
+P: Quanto é 3/4 de 60?
+* 45
+- 20
+- 40
+- 48
+E: 60 ÷ 4 = 15, e 15 × 3 = 45.
+P: Quanto é 2/3 ÷ 4/9?
+* 3/2
+- 8/27
+- 2/3
+- 6/12
+E: Dividir é multiplicar pelo inverso: 2/3 × 9/4 = 18/12 = 3/2.
+P: Qual destas frações é a maior?
+* 5/6
+- 3/4
+- 2/3
+- 7/12
+E: Com denominador 12: 10/12, 9/12, 8/12 e 7/12. A maior é 10/12, ou seja, 5/6.
+P: João gastou 2/5 do dinheiro e ficou com R$ 90. Quanto ele tinha?
+* R$ 150
+- R$ 126
+- R$ 135
+- R$ 225
+E: Sobraram 3/5, que valem 90. Um quinto vale 30, e o total é 5 × 30 = 150.
+
+## Razão e proporção
+P: Em uma sala há 12 homens e 18 mulheres. Qual é a razão entre homens e mulheres?
+* 2/3
+- 3/2
+- 2/5
+- 3/5
+E: 12/18, dividindo os dois por 6, é 2/3. A ordem da pergunta importa.
+P: Em um mapa na escala 1:50.000, 4 cm representam que distância real?
+* 2 km
+- 20 km
+- 200 m
+- 12,5 km
+E: 4 × 50.000 = 200.000 cm, que são 2.000 m, ou 2 km.
+P: Se x/8 = 15/24, qual é o valor de x?
+* 5
+- 3
+- 6
+- 45
+E: Multiplicando em cruz: 24x = 120, então x = 5.
+P: R$ 600 foram divididos entre Ana e Bia na proporção de 2 para 3. Quanto Bia recebeu?
+* R$ 360
+- R$ 240
+- R$ 300
+- R$ 400
+E: São 5 partes de 120. Bia recebeu 3 partes: 360.
+P: Uma receita usa 2 xícaras de farinha para 3 ovos. Quantas xícaras são necessárias para 12 ovos?
+* 8
+- 6
+- 9
+- 18
+E: 12 ovos são 4 vezes 3 ovos. Então 4 × 2 = 8 xícaras.
+
+## Juros simples
+P: Quanto rende R$ 1.000 a 2% ao mês, em juros simples, por 5 meses?
+* R$ 100
+- R$ 20
+- R$ 110
+- R$ 200
+E: J = C × i × t = 1.000 × 0,02 × 5 = 100.
+P: Um capital de R$ 800 rendeu R$ 96 de juros simples em 6 meses. Qual foi a taxa mensal?
+* 2%
+- 1,5%
+- 3%
+- 12%
+E: 96 ÷ (800 × 6) = 0,02, que é 2% ao mês.
+P: Em quantos meses R$ 500 rendem R$ 75, a juros simples de 3% ao mês?
+* 5 meses
+- 3 meses
+- 6 meses
+- 15 meses
+E: Por mês são 500 × 0,03 = 15. Então 75 ÷ 15 = 5 meses.
+P: Qual é o montante de R$ 1.200 a juros simples de 1,5% ao mês, por 4 meses?
+* R$ 1.272
+- R$ 1.218
+- R$ 1.260
+- R$ 72
+E: Os juros são 1.200 × 0,015 × 4 = 72. O montante soma o capital: 1.272.
+P: Uma taxa simples de 24% ao ano equivale a quanto por mês?
+* 2%
+- 1,8%
+- 2,4%
+- 12%
+E: Em juros simples basta dividir: 24 ÷ 12 = 2% ao mês.
+
+## Equações
+P: Qual é a solução de 3x − 7 = 14?
+* 7
+- 3
+- 5
+- 21
+E: 3x = 21, então x = 7.
+P: O dobro de um número mais 9 é igual a 31. Qual é o número?
+* 11
+- 10
+- 20
+- 22
+E: 2x + 9 = 31, 2x = 22 e x = 11.
+P: A soma de dois números é 50, e a diferença é 8. Qual é o maior?
+* 29
+- 21
+- 25
+- 42
+E: O maior é (50 + 8) ÷ 2 = 29. O menor é 21.
+P: Qual é a solução de 5(x − 2) = 3x + 4?
+* 7
+- 3
+- 5
+- 14
+E: 5x − 10 = 3x + 4, então 2x = 14 e x = 7.
+P: Quais são as raízes de x² − 5x + 6 = 0?
+* 2 e 3
+- 1 e 6
+- −2 e −3
+- 1 e 5
+E: Dois números com soma 5 e produto 6: 2 e 3.
