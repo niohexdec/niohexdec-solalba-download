@@ -1,5 +1,5 @@
 # Matemática para concursos
-D: Porcentagem, regra de três, frações, proporção, juros simples e equações, com a conta explicada em cada questão.
+D: Porcentagem, regra de três, frações, proporção, juros simples e equações.
 A: Matemática
 
 ## Porcentagem
