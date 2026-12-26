@@ -1,8 +1,15 @@
 {
     "baralhos":  [
                      {
+                         "titulo":  "Inglês para entrevistas",
+                         "descricao":  "Apresentação, perguntas clássicas e os erros mais comuns de brasileiros.",
+                         "area":  "Inglês",
+                         "total":  50,
+                         "arquivo":  "ingles-para-entrevistas.txt"
+                     },
+                     {
                          "titulo":  "Matemática para concursos",
-                         "descricao":  "Porcentagem, regra de três, frações, proporção, juros simples e equações, com a conta explicada em cada questão.",
+                         "descricao":  "Porcentagem, regra de três, frações, proporção, juros simples e equações.",
                          "area":  "Matemática",
                          "total":  30,
                          "arquivo":  "matematica-para-concursos.txt"
