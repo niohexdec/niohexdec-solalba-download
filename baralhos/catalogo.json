@@ -1,0 +1,11 @@
+{
+    "baralhos":  [
+                     {
+                         "titulo":  "Matemática para concursos",
+                         "descricao":  "Porcentagem, regra de três, frações, proporção, juros simples e equações, com a conta explicada em cada questão.",
+                         "area":  "Matemática",
+                         "total":  30,
+                         "arquivo":  "matematica-para-concursos.txt"
+                     }
+                 ]
+}
