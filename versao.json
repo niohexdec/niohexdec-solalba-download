@@ -1,1 +1,1 @@
-{"versao": "2.0.3", "sha256": "deea1bb1e746102510fda25ef160c9be662507203d629dcb8a20333f1943754d", "novidades": "Aviso de versão nova corrigido, busca em Baralhos prontos e baralhos pela internet."}
+{"versao":"2.1.0","sha256":"0e3ba407387e08bf54f549bca18e3b9de6ece54f8593a6ef7acde88223165b65","novidades":"Estudo com IA gratuita (Gemini ou Ollama): cartões de vários tipos, explicação dos erros enquanto a IA escreve e plano de estudo até a prova. Importação de PDF, Word e Excel, vídeos em janela própria e ligados aos cartões, avisos na tela e mapa com domínio e pré-requisitos."}
